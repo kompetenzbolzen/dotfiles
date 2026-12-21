@@ -1,7 +1,8 @@
+# vi: ft=config
 stylesheet=classic.css
 
 hide_scroll=true
-
+close_on_focus_loss=true
 
 width=15%
 height=40%
