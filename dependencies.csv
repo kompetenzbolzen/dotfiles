@@ -9,7 +9,7 @@ nvim;neovim ty tree-sitter-cli curl shellcheck
 tmux;tmux
 khal;khal vdirsyncer
 khard;khard vdirsyncer
-neomutt;neomutt isync msmtp lynx
+neomutt;neomutt isync msmtp lynx python-managesieve
 qt5ct;qt5ct
 qt6ct;qt6ct
 .bashrc;bash bash-completion fzf
